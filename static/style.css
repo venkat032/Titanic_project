@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 2rem;
+    background: radial-gradient(circle at center, #1e1e1e, #0c0c0c);
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    background: #1e1e1e;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 0 20px rgba(0,255,255,0.3);
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-in-out;
+}
+
+.container.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.title {
+    text-align: center;
+    color: #00ffff;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    animation: pulse 2s infinite;
+}
+
+.form label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.form input,
+.form select {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.3rem;
+    border-radius: 8px;
+    border: none;
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+.form input:focus,
+.form select:focus {
+    outline: none;
+    border: 1px solid #00ffff;
+}
+
+.btn {
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #00ffff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #00cccc;
+}
+
+.result {
+    margin-top: 2rem;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.survived {
+    background-color: #003300;
+    color: #00ff00;
+    box-shadow: 0 0 10px #00ff00;
+}
+
+.not-survived {
+    background-color: #330000;
+    color: #ff4d4d;
+    box-shadow: 0 0 10px #ff4d4d;
+}
+
+@keyframes pulse {
+    0% { text-shadow: 0 0 5px #00ffff; }
+    50% { text-shadow: 0 0 20px #00ffff; }
+    100% { text-shadow: 0 0 5px #00ffff; }
+}
